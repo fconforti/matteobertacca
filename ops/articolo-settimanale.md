@@ -50,8 +50,9 @@ Il testo:
 - Chiudi con un paragrafo che ricorda che Matteo riceve a Camaiore e con il link
   `[prenotare una prima visita qui](../../#contatti)`.
 - Non scrivere l'email di Matteo, il suo indirizzo, i suoi orari, prezzi o titoli che non sono in
-  `src/site.ts`. La prima visita è gratuita: puoi dirlo nel
-  paragrafo finale.
+  `src/site.ts`. La prima visita NON è gratuita: non scrivere mai che lo è e non parlare di prezzi.
+  Nel paragrafo finale puoi dire che, se non si è sicuri, ci si può sentire prima al telefono e
+  mandare esami o referti per capire se è un problema su cui Matteo può lavorare.
 
 Rileggi tutto l'articolo una volta prima di andare avanti e togli le frasi che suonano artificiali.
 

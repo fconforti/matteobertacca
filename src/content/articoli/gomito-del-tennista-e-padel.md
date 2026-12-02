@@ -80,4 +80,4 @@ Se giochi, ne parliamo insieme: a volte basta ridurre per qualche settimana il n
 - **La fascia per il gomito**, quella che si stringe sull'avambraccio sotto il gomito, aiuta alcune persone durante lo sport o il lavoro. Se non senti differenza, non serve.
 - **Pazienza con i tempi.** Il miglioramento è graduale e a volte alterna settimane buone e meno buone. Tornare a giocare troppo presto, appena il dolore cala, è la causa più comune delle ricadute.
 
-Ricevo a Camaiore, a pochi minuti da Lido di Camaiore, Viareggio e Pietrasanta. Se il gomito ti fa male da qualche settimana e vuoi capire cosa lo sovraccarica, puoi [prenotare una prima visita qui](../../#contatti): la prima visita è gratuita.
+Ricevo a Camaiore, a pochi minuti da Lido di Camaiore, Viareggio e Pietrasanta. Se il gomito ti fa male da qualche settimana e vuoi capire cosa lo sovraccarica, puoi [prenotare una prima visita qui](../../#contatti).

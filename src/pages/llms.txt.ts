@@ -21,7 +21,7 @@ export async function GET({ site: siteUrl }: APIContext) {
     '',
     '## Pagine',
     '',
-    `- [Home](${abs(u, '/')}): chi è ${site.name}, di cosa si occupa, come si svolge la prima visita (gratuita), contatti e orari`,
+    `- [Home](${abs(u, '/')}): chi è ${site.name}, di cosa si occupa, come si svolge la prima visita, contatti e orari`,
     `- [Tutti gli articoli](${abs(u, '/articoli/')})`,
     '',
     '## Optional',

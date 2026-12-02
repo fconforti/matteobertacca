@@ -8,6 +8,8 @@ Se la lista è vuota, il job sceglie da solo un argomento nuovo, adatto alla sta
 - [x] Colpo di frusta dopo un tamponamento: cosa fare nelle settimane successive (Collo e testa) → colpo-di-frusta-dopo-tamponamento
 - [x] Gomito del tennista e del padel: dolore all'esterno del gomito (Spalle e articolazioni) → gomito-del-tennista-e-padel
 - [x] Mal di schiena nei bambini e negli adolescenti: zaino, crescita, sport (Donna e età) → mal-di-schiena-bambini-adolescenti
+- [ ] Esercizio terapeutico ed esercizio preventivo: perché servono oltre alla seduta osteopatica (Le basi). Richiesto da Matteo: viene dalle scienze motorie, gli esercizi da fare a casa fanno parte del percorso.
+- [ ] Colpo di frusta e rettilineizzazione del tratto cervicale: cosa vuol dire quando lo leggi nel referto (Collo e testa). Richiesto da Matteo; collega l'articolo colpo-di-frusta-dopo-tamponamento.
 - [ ] Vertigini e cervicale: cosa c'entra il collo e quando serve il medico (Collo e testa)
 - [ ] Distorsione alla caviglia: cosa fare subito e come riprendere a camminare (Spalle e articolazioni)
 - [ ] Sci e snowboard: preparare schiena e ginocchia alla settimana bianca (Sport e lavoro)

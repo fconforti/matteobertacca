@@ -22,7 +22,7 @@ No, per prenotare una visita dall'osteopata non serve una prescrizione. Se però
 
 ## Quanto costa la prima visita?
 
-La prima visita è gratuita. È il momento in cui mi racconti il problema, faccio la valutazione e ti dico se e come possiamo lavorare insieme. Per le sedute successive ti do tutte le informazioni in studio o quando mi scrivi. Come si svolge la prima visita lo spiego [nella home del sito](../../#prima-visita).
+Il costo della prima visita e delle sedute successive te lo dico quando mi scrivi o mi chiami. Se non sei sicuro che l'osteopatia faccia al caso tuo, prima di prenotare possiamo sentirci al telefono: mi mandi gli esami o i referti che hai, li guardo e ti dico se è un problema su cui posso lavorare. Come si svolge la prima visita lo spiego [nella home del sito](../../#prima-visita).
 
 ## Il trattamento fa male?
 

@@ -37,7 +37,7 @@ export function postMarkdown(post: Post, siteUrl: URL): string {
     '---',
     '',
     `Questo articolo ha uno scopo informativo e non sostituisce una visita medica.`,
-    `Per una prima visita gratuita con ${site.name}: ${abs(siteUrl, '/#contatti')} · WhatsApp ${site.contact.phone}.`,
+    `Per prenotare una prima visita con ${site.name}: ${abs(siteUrl, '/#contatti')} · WhatsApp ${site.contact.phone}.`,
     '',
   ].join('\n');
 }
@@ -63,7 +63,8 @@ export function aboutMarkdown(siteUrl: URL): string {
     ...(isReal('email') ? [`- Email: ${c.email}`] : []),
     isReal('address') ? `- Studio: ${c.address}, ${c.postalCode} ${c.city} (${c.province})` : `- Studio: ${c.city} (${c.province})`,
     ...(isReal('hours') ? [`- Orari: ${site.hours}`] : []),
-    `- La prima visita è gratuita e dura circa un'ora: colloquio, valutazione, trattamento manuale, piano con il numero indicativo di sedute.`,
+    `- La prima visita dura circa un'ora: colloquio, valutazione, trattamento manuale, piano con il numero indicativo di sedute.`,
+    `- Prima di prenotare si può fare una breve consulenza al telefono: si inviano esami o referti e ${site.name} dice se il problema è trattabile con l'osteopatia.`,
     `- Pagina: ${abs(siteUrl, '/#contatti')}`,
   ].join('\n');
 }

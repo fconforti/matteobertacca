@@ -73,4 +73,4 @@ Chi ha ancora fastidio dopo tre mesi spesso si preoccupa che il problema sia div
 
 In questa fase conta riprendere fiducia nel movimento, con attività regolare e graduale. Il trattamento manuale può ridurre la rigidità e rendere più facile muoversi, ma da solo non basta. Se i sintomi non migliorano o compaiono disturbi nuovi, torna dal medico per una nuova valutazione.
 
-Ricevo a Camaiore, a pochi minuti da Viareggio, Pietrasanta e Massarosa. Se dopo un tamponamento il collo non è tornato come prima, puoi [prenotare una prima visita qui](../../#contatti): la prima visita è gratuita, e ci serve anche per capire insieme se l'osteopatia è la strada giusta per te.
+Ricevo a Camaiore, a pochi minuti da Viareggio, Pietrasanta e Massarosa. Se dopo un tamponamento il collo non è tornato come prima, puoi [prenotare una prima visita qui](../../#contatti): la prima visita ci serve anche per capire insieme se l'osteopatia è la strada giusta per te.

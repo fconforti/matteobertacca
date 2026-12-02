@@ -77,4 +77,4 @@ Poi osservo come si muove, valuto la schiena, il bacino, le anche e la rigidità
 - **Il sonno.** Un ragazzo che dorme poco recupera peggio dagli allenamenti e sente di più il dolore. Il telefono fuori dalla camera la sera aiuta più di qualsiasi cuscino.
 - **Parla con l'allenatore** se il dolore è legato allo sport: spesso basta ridurre per un periodo i salti o gli esercizi in cui la schiena si inarca.
 
-Ricevo a Camaiore, comodo per chi abita a Lido di Camaiore, Viareggio, Pietrasanta e Massarosa. Se tuo figlio ha mal di schiena da qualche settimana e il pediatra ha già escluso cause da approfondire, puoi [prenotare una prima visita qui](../../#contatti): la prima visita è gratuita.
+Ricevo a Camaiore, comodo per chi abita a Lido di Camaiore, Viareggio, Pietrasanta e Massarosa. Se tuo figlio ha mal di schiena da qualche settimana e il pediatra ha già escluso cause da approfondire, puoi [prenotare una prima visita qui](../../#contatti).
