@@ -23,7 +23,7 @@ const updatedLabel = updated.toLocaleDateString('it-IT', { day: 'numeric', month
     <div class="content">
       <h2>Chi è il titolare</h2>
       <p>
-        Il titolare del trattamento è {site.name}, {site.profession.toLowerCase()} a {site.contact.city} ({site.contact.province}).
+        Il titolare del trattamento è {site.name}, {site.profession.toLowerCase()} a {site.contact.city} ({site.contact.province}), P.IVA {site.vat}.
         Per qualsiasi domanda sui tuoi dati puoi scrivermi su <a href={whatsappUrl} target="_blank" rel="noopener">WhatsApp</a> o chiamarmi al <a href={`tel:${site.contact.phone.replace(/\s/g, '')}`}>{site.contact.phoneDisplay}</a>.
       </p>
 

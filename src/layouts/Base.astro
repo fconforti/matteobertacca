@@ -134,6 +134,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [...baseGraph(Astro.sit
         <div>
           <strong>{site.name}</strong>
           {site.profession} · {site.contact.city} ({site.contact.province}), {site.area}
+          <span class="vat">P.IVA {site.vat}</span>
         </div>
         <nav aria-label="Footer">
           <a href={href('/articoli/')}>Articoli</a>

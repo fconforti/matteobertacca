@@ -12,6 +12,8 @@ export const site = {
   area: 'Versilia',
   towns: ['Camaiore', 'Lido di Camaiore', 'Pietrasanta', 'Forte dei Marmi', 'Viareggio', 'Marina di Pietrasanta', 'Seravezza', 'Massarosa'],
   region: 'Toscana',
+  // Partita IVA (ditta individuale, dal certificato dell'Agenzia delle Entrate). Va nel footer di ogni pagina.
+  vat: '02756210460',
   // Contatti. Telefono e WhatsApp reali; email e indirizzo ancora segnaposto.
   contact: {
     phone: '+39 340 797 0063',
